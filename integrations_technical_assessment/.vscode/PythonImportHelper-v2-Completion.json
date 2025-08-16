@@ -1,0 +1,850 @@
+[
+    {
+        "label": "datetime",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "datetime",
+        "description": "datetime",
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "json",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "json",
+        "description": "json",
+        "detail": "json",
+        "documentation": {}
+    },
+    {
+        "label": "secrets",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "secrets",
+        "description": "secrets",
+        "detail": "secrets",
+        "documentation": {}
+    },
+    {
+        "label": "Request",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "HTTPException",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Request",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "HTTPException",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Request",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "HTTPException",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "FastAPI",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Form",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Request",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "HTMLResponse",
+        "importPath": "fastapi.responses",
+        "description": "fastapi.responses",
+        "isExtraImport": true,
+        "detail": "fastapi.responses",
+        "documentation": {}
+    },
+    {
+        "label": "HTMLResponse",
+        "importPath": "fastapi.responses",
+        "description": "fastapi.responses",
+        "isExtraImport": true,
+        "detail": "fastapi.responses",
+        "documentation": {}
+    },
+    {
+        "label": "HTMLResponse",
+        "importPath": "fastapi.responses",
+        "description": "fastapi.responses",
+        "isExtraImport": true,
+        "detail": "fastapi.responses",
+        "documentation": {}
+    },
+    {
+        "label": "httpx",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "httpx",
+        "description": "httpx",
+        "detail": "httpx",
+        "documentation": {}
+    },
+    {
+        "label": "asyncio",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "asyncio",
+        "description": "asyncio",
+        "detail": "asyncio",
+        "documentation": {}
+    },
+    {
+        "label": "base64",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "base64",
+        "description": "base64",
+        "detail": "base64",
+        "documentation": {}
+    },
+    {
+        "label": "hashlib",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "hashlib",
+        "description": "hashlib",
+        "detail": "hashlib",
+        "documentation": {}
+    },
+    {
+        "label": "requests",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "requests",
+        "description": "requests",
+        "detail": "requests",
+        "documentation": {}
+    },
+    {
+        "label": "IntegrationItem",
+        "importPath": "integrations.integration_item",
+        "description": "integrations.integration_item",
+        "isExtraImport": true,
+        "detail": "integrations.integration_item",
+        "documentation": {}
+    },
+    {
+        "label": "IntegrationItem",
+        "importPath": "integrations.integration_item",
+        "description": "integrations.integration_item",
+        "isExtraImport": true,
+        "detail": "integrations.integration_item",
+        "documentation": {}
+    },
+    {
+        "label": "IntegrationItem",
+        "importPath": "integrations.integration_item",
+        "description": "integrations.integration_item",
+        "isExtraImport": true,
+        "detail": "integrations.integration_item",
+        "documentation": {}
+    },
+    {
+        "label": "add_key_value_redis",
+        "importPath": "redis_client",
+        "description": "redis_client",
+        "isExtraImport": true,
+        "detail": "redis_client",
+        "documentation": {}
+    },
+    {
+        "label": "get_value_redis",
+        "importPath": "redis_client",
+        "description": "redis_client",
+        "isExtraImport": true,
+        "detail": "redis_client",
+        "documentation": {}
+    },
+    {
+        "label": "delete_key_redis",
+        "importPath": "redis_client",
+        "description": "redis_client",
+        "isExtraImport": true,
+        "detail": "redis_client",
+        "documentation": {}
+    },
+    {
+        "label": "add_key_value_redis",
+        "importPath": "redis_client",
+        "description": "redis_client",
+        "isExtraImport": true,
+        "detail": "redis_client",
+        "documentation": {}
+    },
+    {
+        "label": "get_value_redis",
+        "importPath": "redis_client",
+        "description": "redis_client",
+        "isExtraImport": true,
+        "detail": "redis_client",
+        "documentation": {}
+    },
+    {
+        "label": "delete_key_redis",
+        "importPath": "redis_client",
+        "description": "redis_client",
+        "isExtraImport": true,
+        "detail": "redis_client",
+        "documentation": {}
+    },
+    {
+        "label": "add_key_value_redis",
+        "importPath": "redis_client",
+        "description": "redis_client",
+        "isExtraImport": true,
+        "detail": "redis_client",
+        "documentation": {}
+    },
+    {
+        "label": "get_value_redis",
+        "importPath": "redis_client",
+        "description": "redis_client",
+        "isExtraImport": true,
+        "detail": "redis_client",
+        "documentation": {}
+    },
+    {
+        "label": "delete_key_redis",
+        "importPath": "redis_client",
+        "description": "redis_client",
+        "isExtraImport": true,
+        "detail": "redis_client",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "CORSMiddleware",
+        "importPath": "fastapi.middleware.cors",
+        "description": "fastapi.middleware.cors",
+        "isExtraImport": true,
+        "detail": "fastapi.middleware.cors",
+        "documentation": {}
+    },
+    {
+        "label": "authorize_airtable",
+        "importPath": "integrations.airtable",
+        "description": "integrations.airtable",
+        "isExtraImport": true,
+        "detail": "integrations.airtable",
+        "documentation": {}
+    },
+    {
+        "label": "get_items_airtable",
+        "importPath": "integrations.airtable",
+        "description": "integrations.airtable",
+        "isExtraImport": true,
+        "detail": "integrations.airtable",
+        "documentation": {}
+    },
+    {
+        "label": "oauth2callback_airtable",
+        "importPath": "integrations.airtable",
+        "description": "integrations.airtable",
+        "isExtraImport": true,
+        "detail": "integrations.airtable",
+        "documentation": {}
+    },
+    {
+        "label": "get_airtable_credentials",
+        "importPath": "integrations.airtable",
+        "description": "integrations.airtable",
+        "isExtraImport": true,
+        "detail": "integrations.airtable",
+        "documentation": {}
+    },
+    {
+        "label": "authorize_notion",
+        "importPath": "integrations.notion",
+        "description": "integrations.notion",
+        "isExtraImport": true,
+        "detail": "integrations.notion",
+        "documentation": {}
+    },
+    {
+        "label": "get_items_notion",
+        "importPath": "integrations.notion",
+        "description": "integrations.notion",
+        "isExtraImport": true,
+        "detail": "integrations.notion",
+        "documentation": {}
+    },
+    {
+        "label": "oauth2callback_notion",
+        "importPath": "integrations.notion",
+        "description": "integrations.notion",
+        "isExtraImport": true,
+        "detail": "integrations.notion",
+        "documentation": {}
+    },
+    {
+        "label": "get_notion_credentials",
+        "importPath": "integrations.notion",
+        "description": "integrations.notion",
+        "isExtraImport": true,
+        "detail": "integrations.notion",
+        "documentation": {}
+    },
+    {
+        "label": "authorize_hubspot",
+        "importPath": "integrations.hubspot",
+        "description": "integrations.hubspot",
+        "isExtraImport": true,
+        "detail": "integrations.hubspot",
+        "documentation": {}
+    },
+    {
+        "label": "get_hubspot_credentials",
+        "importPath": "integrations.hubspot",
+        "description": "integrations.hubspot",
+        "isExtraImport": true,
+        "detail": "integrations.hubspot",
+        "documentation": {}
+    },
+    {
+        "label": "get_items_hubspot",
+        "importPath": "integrations.hubspot",
+        "description": "integrations.hubspot",
+        "isExtraImport": true,
+        "detail": "integrations.hubspot",
+        "documentation": {}
+    },
+    {
+        "label": "oauth2callback_hubspot",
+        "importPath": "integrations.hubspot",
+        "description": "integrations.hubspot",
+        "isExtraImport": true,
+        "detail": "integrations.hubspot",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "redis.asyncio",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "redis.asyncio",
+        "description": "redis.asyncio",
+        "detail": "redis.asyncio",
+        "documentation": {}
+    },
+    {
+        "label": "safequote",
+        "importPath": "kombu.utils.url",
+        "description": "kombu.utils.url",
+        "isExtraImport": true,
+        "detail": "kombu.utils.url",
+        "documentation": {}
+    },
+    {
+        "label": "stringify",
+        "importPath": "flatted",
+        "description": "flatted",
+        "isExtraImport": true,
+        "detail": "flatted",
+        "documentation": {}
+    },
+    {
+        "label": "parse",
+        "importPath": "flatted",
+        "description": "flatted",
+        "isExtraImport": true,
+        "detail": "flatted",
+        "documentation": {}
+    },
+    {
+        "label": "create_integration_item_metadata_object",
+        "kind": 2,
+        "importPath": "backend.integrations.airtable",
+        "description": "backend.integrations.airtable",
+        "peekOfCode": "def create_integration_item_metadata_object(\n    response_json: str, item_type: str, parent_id=None, parent_name=None\n) -> IntegrationItem:\n    parent_id = None if parent_id is None else parent_id + '_Base'\n    integration_item_metadata = IntegrationItem(\n        id=response_json.get('id', None) + '_' + item_type,\n        name=response_json.get('name', None),\n        type=item_type,\n        parent_id=parent_id,\n        parent_path_or_name=parent_name,",
+        "detail": "backend.integrations.airtable",
+        "documentation": {}
+    },
+    {
+        "label": "fetch_items",
+        "kind": 2,
+        "importPath": "backend.integrations.airtable",
+        "description": "backend.integrations.airtable",
+        "peekOfCode": "def fetch_items(\n    access_token: str, url: str, aggregated_response: list, offset=None\n) -> dict:\n    \"\"\"Fetching the list of bases\"\"\"\n    params = {'offset': offset} if offset is not None else {}\n    headers = {'Authorization': f'Bearer {access_token}'}\n    response = requests.get(url, headers=headers, params=params)\n    if response.status_code == 200:\n        results = response.json().get('bases', {})\n        offset = response.json().get('offset', None)",
+        "detail": "backend.integrations.airtable",
+        "documentation": {}
+    },
+    {
+        "label": "CLIENT_ID",
+        "kind": 5,
+        "importPath": "backend.integrations.airtable",
+        "description": "backend.integrations.airtable",
+        "peekOfCode": "CLIENT_ID = '329147ef-ac8b-4863-bced-77b7b195258f'\nCLIENT_SECRET = 'e59aec7edddef2edf4388ef611b151ab5fc85c61f828df909c147085e8ffb4f1'\nREDIRECT_URI = 'http://localhost:8000/integrations/airtable/oauth2callback'\nauthorization_url = f'https://airtable.com/oauth2/v1/authorize?client_id={CLIENT_ID}&response_type=code&owner=user&redirect_uri=http%3A%2F%2Flocalhost%3A8000%2Fintegrations%2Fairtable%2Foauth2callback'\nencoded_client_id_secret = base64.b64encode(f'{CLIENT_ID}:{CLIENT_SECRET}'.encode()).decode()\nscope = 'data.records:read data.records:write data.recordComments:read data.recordComments:write schema.bases:read schema.bases:write'\nasync def authorize_airtable(user_id, org_id):\n    state_data = {\n        'state': secrets.token_urlsafe(32),\n        'user_id': user_id,",
+        "detail": "backend.integrations.airtable",
+        "documentation": {}
+    },
+    {
+        "label": "CLIENT_SECRET",
+        "kind": 5,
+        "importPath": "backend.integrations.airtable",
+        "description": "backend.integrations.airtable",
+        "peekOfCode": "CLIENT_SECRET = 'e59aec7edddef2edf4388ef611b151ab5fc85c61f828df909c147085e8ffb4f1'\nREDIRECT_URI = 'http://localhost:8000/integrations/airtable/oauth2callback'\nauthorization_url = f'https://airtable.com/oauth2/v1/authorize?client_id={CLIENT_ID}&response_type=code&owner=user&redirect_uri=http%3A%2F%2Flocalhost%3A8000%2Fintegrations%2Fairtable%2Foauth2callback'\nencoded_client_id_secret = base64.b64encode(f'{CLIENT_ID}:{CLIENT_SECRET}'.encode()).decode()\nscope = 'data.records:read data.records:write data.recordComments:read data.recordComments:write schema.bases:read schema.bases:write'\nasync def authorize_airtable(user_id, org_id):\n    state_data = {\n        'state': secrets.token_urlsafe(32),\n        'user_id': user_id,\n        'org_id': org_id",
+        "detail": "backend.integrations.airtable",
+        "documentation": {}
+    },
+    {
+        "label": "REDIRECT_URI",
+        "kind": 5,
+        "importPath": "backend.integrations.airtable",
+        "description": "backend.integrations.airtable",
+        "peekOfCode": "REDIRECT_URI = 'http://localhost:8000/integrations/airtable/oauth2callback'\nauthorization_url = f'https://airtable.com/oauth2/v1/authorize?client_id={CLIENT_ID}&response_type=code&owner=user&redirect_uri=http%3A%2F%2Flocalhost%3A8000%2Fintegrations%2Fairtable%2Foauth2callback'\nencoded_client_id_secret = base64.b64encode(f'{CLIENT_ID}:{CLIENT_SECRET}'.encode()).decode()\nscope = 'data.records:read data.records:write data.recordComments:read data.recordComments:write schema.bases:read schema.bases:write'\nasync def authorize_airtable(user_id, org_id):\n    state_data = {\n        'state': secrets.token_urlsafe(32),\n        'user_id': user_id,\n        'org_id': org_id\n    }",
+        "detail": "backend.integrations.airtable",
+        "documentation": {}
+    },
+    {
+        "label": "authorization_url",
+        "kind": 5,
+        "importPath": "backend.integrations.airtable",
+        "description": "backend.integrations.airtable",
+        "peekOfCode": "authorization_url = f'https://airtable.com/oauth2/v1/authorize?client_id={CLIENT_ID}&response_type=code&owner=user&redirect_uri=http%3A%2F%2Flocalhost%3A8000%2Fintegrations%2Fairtable%2Foauth2callback'\nencoded_client_id_secret = base64.b64encode(f'{CLIENT_ID}:{CLIENT_SECRET}'.encode()).decode()\nscope = 'data.records:read data.records:write data.recordComments:read data.recordComments:write schema.bases:read schema.bases:write'\nasync def authorize_airtable(user_id, org_id):\n    state_data = {\n        'state': secrets.token_urlsafe(32),\n        'user_id': user_id,\n        'org_id': org_id\n    }\n    encoded_state = base64.urlsafe_b64encode(json.dumps(state_data).encode('utf-8')).decode('utf-8')",
+        "detail": "backend.integrations.airtable",
+        "documentation": {}
+    },
+    {
+        "label": "encoded_client_id_secret",
+        "kind": 5,
+        "importPath": "backend.integrations.airtable",
+        "description": "backend.integrations.airtable",
+        "peekOfCode": "encoded_client_id_secret = base64.b64encode(f'{CLIENT_ID}:{CLIENT_SECRET}'.encode()).decode()\nscope = 'data.records:read data.records:write data.recordComments:read data.recordComments:write schema.bases:read schema.bases:write'\nasync def authorize_airtable(user_id, org_id):\n    state_data = {\n        'state': secrets.token_urlsafe(32),\n        'user_id': user_id,\n        'org_id': org_id\n    }\n    encoded_state = base64.urlsafe_b64encode(json.dumps(state_data).encode('utf-8')).decode('utf-8')\n    code_verifier = secrets.token_urlsafe(32)",
+        "detail": "backend.integrations.airtable",
+        "documentation": {}
+    },
+    {
+        "label": "scope",
+        "kind": 5,
+        "importPath": "backend.integrations.airtable",
+        "description": "backend.integrations.airtable",
+        "peekOfCode": "scope = 'data.records:read data.records:write data.recordComments:read data.recordComments:write schema.bases:read schema.bases:write'\nasync def authorize_airtable(user_id, org_id):\n    state_data = {\n        'state': secrets.token_urlsafe(32),\n        'user_id': user_id,\n        'org_id': org_id\n    }\n    encoded_state = base64.urlsafe_b64encode(json.dumps(state_data).encode('utf-8')).decode('utf-8')\n    code_verifier = secrets.token_urlsafe(32)\n    m = hashlib.sha256()",
+        "detail": "backend.integrations.airtable",
+        "documentation": {}
+    },
+    {
+        "label": "create_integration_item_metadata_object",
+        "kind": 2,
+        "importPath": "backend.integrations.hubspot",
+        "description": "backend.integrations.hubspot",
+        "peekOfCode": "def create_integration_item_metadata_object(contact, item_type='Contact'):\n    return IntegrationItem(\n        id=str(contact.get('id')),\n        type=item_type,\n        name=f\"{contact.get('properties', {}).get('firstname', '')} {contact.get('properties', {}).get('lastname', '')}\",\n        creation_time=contact.get('properties', {}).get('createdate'),\n        last_modified_time=contact.get('properties', {}).get('lastmodifieddate'),\n        url=f\"https://app.hubspot.com/contacts/{contact.get('id')}\",\n    )\nasync def get_items_hubspot(credentials):",
+        "detail": "backend.integrations.hubspot",
+        "documentation": {}
+    },
+    {
+        "label": "CLIENT_ID",
+        "kind": 5,
+        "importPath": "backend.integrations.hubspot",
+        "description": "backend.integrations.hubspot",
+        "peekOfCode": "CLIENT_ID = 'YOUR_HUBSPOT_CLIENT_ID'\nCLIENT_SECRET = 'YOUR_HUBSPOT_CLIENT_SECRET'\nREDIRECT_URI = 'http://localhost:8000/integrations/hubspot/oauth2callback'\nSCOPE = 'contacts crm.objects.contacts.read'\nencoded_client_id_secret = base64.b64encode(f'{CLIENT_ID}:{CLIENT_SECRET}'.encode()).decode()\nauthorization_url = f'https://app.hubspot.com/oauth/authorize?client_id={CLIENT_ID}&redirect_uri={REDIRECT_URI}&scope={SCOPE}'\nasync def authorize_hubspot(user_id, org_id):\n    state_data = {\n        'state': secrets.token_urlsafe(32),\n        'user_id': user_id,",
+        "detail": "backend.integrations.hubspot",
+        "documentation": {}
+    },
+    {
+        "label": "CLIENT_SECRET",
+        "kind": 5,
+        "importPath": "backend.integrations.hubspot",
+        "description": "backend.integrations.hubspot",
+        "peekOfCode": "CLIENT_SECRET = 'YOUR_HUBSPOT_CLIENT_SECRET'\nREDIRECT_URI = 'http://localhost:8000/integrations/hubspot/oauth2callback'\nSCOPE = 'contacts crm.objects.contacts.read'\nencoded_client_id_secret = base64.b64encode(f'{CLIENT_ID}:{CLIENT_SECRET}'.encode()).decode()\nauthorization_url = f'https://app.hubspot.com/oauth/authorize?client_id={CLIENT_ID}&redirect_uri={REDIRECT_URI}&scope={SCOPE}'\nasync def authorize_hubspot(user_id, org_id):\n    state_data = {\n        'state': secrets.token_urlsafe(32),\n        'user_id': user_id,\n        'org_id': org_id",
+        "detail": "backend.integrations.hubspot",
+        "documentation": {}
+    },
+    {
+        "label": "REDIRECT_URI",
+        "kind": 5,
+        "importPath": "backend.integrations.hubspot",
+        "description": "backend.integrations.hubspot",
+        "peekOfCode": "REDIRECT_URI = 'http://localhost:8000/integrations/hubspot/oauth2callback'\nSCOPE = 'contacts crm.objects.contacts.read'\nencoded_client_id_secret = base64.b64encode(f'{CLIENT_ID}:{CLIENT_SECRET}'.encode()).decode()\nauthorization_url = f'https://app.hubspot.com/oauth/authorize?client_id={CLIENT_ID}&redirect_uri={REDIRECT_URI}&scope={SCOPE}'\nasync def authorize_hubspot(user_id, org_id):\n    state_data = {\n        'state': secrets.token_urlsafe(32),\n        'user_id': user_id,\n        'org_id': org_id\n    }",
+        "detail": "backend.integrations.hubspot",
+        "documentation": {}
+    },
+    {
+        "label": "SCOPE",
+        "kind": 5,
+        "importPath": "backend.integrations.hubspot",
+        "description": "backend.integrations.hubspot",
+        "peekOfCode": "SCOPE = 'contacts crm.objects.contacts.read'\nencoded_client_id_secret = base64.b64encode(f'{CLIENT_ID}:{CLIENT_SECRET}'.encode()).decode()\nauthorization_url = f'https://app.hubspot.com/oauth/authorize?client_id={CLIENT_ID}&redirect_uri={REDIRECT_URI}&scope={SCOPE}'\nasync def authorize_hubspot(user_id, org_id):\n    state_data = {\n        'state': secrets.token_urlsafe(32),\n        'user_id': user_id,\n        'org_id': org_id\n    }\n    encoded_state = base64.urlsafe_b64encode(json.dumps(state_data).encode('utf-8')).decode('utf-8')",
+        "detail": "backend.integrations.hubspot",
+        "documentation": {}
+    },
+    {
+        "label": "encoded_client_id_secret",
+        "kind": 5,
+        "importPath": "backend.integrations.hubspot",
+        "description": "backend.integrations.hubspot",
+        "peekOfCode": "encoded_client_id_secret = base64.b64encode(f'{CLIENT_ID}:{CLIENT_SECRET}'.encode()).decode()\nauthorization_url = f'https://app.hubspot.com/oauth/authorize?client_id={CLIENT_ID}&redirect_uri={REDIRECT_URI}&scope={SCOPE}'\nasync def authorize_hubspot(user_id, org_id):\n    state_data = {\n        'state': secrets.token_urlsafe(32),\n        'user_id': user_id,\n        'org_id': org_id\n    }\n    encoded_state = base64.urlsafe_b64encode(json.dumps(state_data).encode('utf-8')).decode('utf-8')\n    await add_key_value_redis(f'hubspot_state:{org_id}:{user_id}', json.dumps(state_data), expire=600)",
+        "detail": "backend.integrations.hubspot",
+        "documentation": {}
+    },
+    {
+        "label": "authorization_url",
+        "kind": 5,
+        "importPath": "backend.integrations.hubspot",
+        "description": "backend.integrations.hubspot",
+        "peekOfCode": "authorization_url = f'https://app.hubspot.com/oauth/authorize?client_id={CLIENT_ID}&redirect_uri={REDIRECT_URI}&scope={SCOPE}'\nasync def authorize_hubspot(user_id, org_id):\n    state_data = {\n        'state': secrets.token_urlsafe(32),\n        'user_id': user_id,\n        'org_id': org_id\n    }\n    encoded_state = base64.urlsafe_b64encode(json.dumps(state_data).encode('utf-8')).decode('utf-8')\n    await add_key_value_redis(f'hubspot_state:{org_id}:{user_id}', json.dumps(state_data), expire=600)\n    return f'{authorization_url}&state={encoded_state}'",
+        "detail": "backend.integrations.hubspot",
+        "documentation": {}
+    },
+    {
+        "label": "IntegrationItem",
+        "kind": 6,
+        "importPath": "backend.integrations.integration_item",
+        "description": "backend.integrations.integration_item",
+        "peekOfCode": "class IntegrationItem:\n    def __init__(\n        self,\n        id: Optional[str] = None,\n        type: Optional[str] = None,\n        directory: bool = False,\n        parent_path_or_name: Optional[str] = None,\n        parent_id: Optional[str] = None,\n        name: Optional[str] = None,\n        creation_time: Optional[datetime] = None,",
+        "detail": "backend.integrations.integration_item",
+        "documentation": {}
+    },
+    {
+        "label": "create_integration_item_metadata_object",
+        "kind": 2,
+        "importPath": "backend.integrations.notion",
+        "description": "backend.integrations.notion",
+        "peekOfCode": "def create_integration_item_metadata_object(\n    response_json: str,\n) -> IntegrationItem:\n    \"\"\"creates an integration metadata object from the response\"\"\"\n    name = _recursive_dict_search(response_json['properties'], 'content')\n    parent_type = (\n        ''\n        if response_json['parent']['type'] is None\n        else response_json['parent']['type']\n    )",
+        "detail": "backend.integrations.notion",
+        "documentation": {}
+    },
+    {
+        "label": "CLIENT_ID",
+        "kind": 5,
+        "importPath": "backend.integrations.notion",
+        "description": "backend.integrations.notion",
+        "peekOfCode": "CLIENT_ID = 'XXX'\nCLIENT_SECRET = 'XXX'\nencoded_client_id_secret = base64.b64encode(f'{CLIENT_ID}:{CLIENT_SECRET}'.encode()).decode()\nREDIRECT_URI = 'http://localhost:8000/integrations/notion/oauth2callback'\nauthorization_url = f'https://api.notion.com/v1/oauth/authorize?client_id={CLIENT_ID}&response_type=code&owner=user&redirect_uri=http%3A%2F%2Flocalhost%3A8000%2Fintegrations%2Fnotion%2Foauth2callback'\nasync def authorize_notion(user_id, org_id):\n    state_data = {\n        'state': secrets.token_urlsafe(32),\n        'user_id': user_id,\n        'org_id': org_id",
+        "detail": "backend.integrations.notion",
+        "documentation": {}
+    },
+    {
+        "label": "CLIENT_SECRET",
+        "kind": 5,
+        "importPath": "backend.integrations.notion",
+        "description": "backend.integrations.notion",
+        "peekOfCode": "CLIENT_SECRET = 'XXX'\nencoded_client_id_secret = base64.b64encode(f'{CLIENT_ID}:{CLIENT_SECRET}'.encode()).decode()\nREDIRECT_URI = 'http://localhost:8000/integrations/notion/oauth2callback'\nauthorization_url = f'https://api.notion.com/v1/oauth/authorize?client_id={CLIENT_ID}&response_type=code&owner=user&redirect_uri=http%3A%2F%2Flocalhost%3A8000%2Fintegrations%2Fnotion%2Foauth2callback'\nasync def authorize_notion(user_id, org_id):\n    state_data = {\n        'state': secrets.token_urlsafe(32),\n        'user_id': user_id,\n        'org_id': org_id\n    }",
+        "detail": "backend.integrations.notion",
+        "documentation": {}
+    },
+    {
+        "label": "encoded_client_id_secret",
+        "kind": 5,
+        "importPath": "backend.integrations.notion",
+        "description": "backend.integrations.notion",
+        "peekOfCode": "encoded_client_id_secret = base64.b64encode(f'{CLIENT_ID}:{CLIENT_SECRET}'.encode()).decode()\nREDIRECT_URI = 'http://localhost:8000/integrations/notion/oauth2callback'\nauthorization_url = f'https://api.notion.com/v1/oauth/authorize?client_id={CLIENT_ID}&response_type=code&owner=user&redirect_uri=http%3A%2F%2Flocalhost%3A8000%2Fintegrations%2Fnotion%2Foauth2callback'\nasync def authorize_notion(user_id, org_id):\n    state_data = {\n        'state': secrets.token_urlsafe(32),\n        'user_id': user_id,\n        'org_id': org_id\n    }\n    encoded_state = json.dumps(state_data)",
+        "detail": "backend.integrations.notion",
+        "documentation": {}
+    },
+    {
+        "label": "REDIRECT_URI",
+        "kind": 5,
+        "importPath": "backend.integrations.notion",
+        "description": "backend.integrations.notion",
+        "peekOfCode": "REDIRECT_URI = 'http://localhost:8000/integrations/notion/oauth2callback'\nauthorization_url = f'https://api.notion.com/v1/oauth/authorize?client_id={CLIENT_ID}&response_type=code&owner=user&redirect_uri=http%3A%2F%2Flocalhost%3A8000%2Fintegrations%2Fnotion%2Foauth2callback'\nasync def authorize_notion(user_id, org_id):\n    state_data = {\n        'state': secrets.token_urlsafe(32),\n        'user_id': user_id,\n        'org_id': org_id\n    }\n    encoded_state = json.dumps(state_data)\n    await add_key_value_redis(f'notion_state:{org_id}:{user_id}', encoded_state, expire=600)",
+        "detail": "backend.integrations.notion",
+        "documentation": {}
+    },
+    {
+        "label": "authorization_url",
+        "kind": 5,
+        "importPath": "backend.integrations.notion",
+        "description": "backend.integrations.notion",
+        "peekOfCode": "authorization_url = f'https://api.notion.com/v1/oauth/authorize?client_id={CLIENT_ID}&response_type=code&owner=user&redirect_uri=http%3A%2F%2Flocalhost%3A8000%2Fintegrations%2Fnotion%2Foauth2callback'\nasync def authorize_notion(user_id, org_id):\n    state_data = {\n        'state': secrets.token_urlsafe(32),\n        'user_id': user_id,\n        'org_id': org_id\n    }\n    encoded_state = json.dumps(state_data)\n    await add_key_value_redis(f'notion_state:{org_id}:{user_id}', encoded_state, expire=600)\n    return f'{authorization_url}&state={encoded_state}'",
+        "detail": "backend.integrations.notion",
+        "documentation": {}
+    },
+    {
+        "label": "read_root",
+        "kind": 2,
+        "importPath": "backend.main",
+        "description": "backend.main",
+        "peekOfCode": "def read_root():\n    return {'Ping': 'Pong'}\n# Airtable\n@app.post('/integrations/airtable/authorize')\nasync def authorize_airtable_integration(user_id: str = Form(...), org_id: str = Form(...)):\n    return await authorize_airtable(user_id, org_id)\n@app.get('/integrations/airtable/oauth2callback')\nasync def oauth2callback_airtable_integration(request: Request):\n    return await oauth2callback_airtable(request)\n@app.post('/integrations/airtable/credentials')",
+        "detail": "backend.main",
+        "documentation": {}
+    },
+    {
+        "label": "app",
+        "kind": 5,
+        "importPath": "backend.main",
+        "description": "backend.main",
+        "peekOfCode": "app = FastAPI()\norigins = [\n    \"http://localhost:3000\",  # React app address\n]\napp.add_middleware(\n    CORSMiddleware,\n    allow_origins=origins,\n    allow_credentials=True,\n    allow_methods=[\"*\"],\n    allow_headers=[\"*\"],",
+        "detail": "backend.main",
+        "documentation": {}
+    },
+    {
+        "label": "origins",
+        "kind": 5,
+        "importPath": "backend.main",
+        "description": "backend.main",
+        "peekOfCode": "origins = [\n    \"http://localhost:3000\",  # React app address\n]\napp.add_middleware(\n    CORSMiddleware,\n    allow_origins=origins,\n    allow_credentials=True,\n    allow_methods=[\"*\"],\n    allow_headers=[\"*\"],\n)",
+        "detail": "backend.main",
+        "documentation": {}
+    },
+    {
+        "label": "redis_host",
+        "kind": 5,
+        "importPath": "backend.redis_client",
+        "description": "backend.redis_client",
+        "peekOfCode": "redis_host = safequote(os.environ.get('REDIS_HOST', 'localhost'))\nredis_client = redis.Redis(host=redis_host, port=6379, db=0)\nasync def add_key_value_redis(key, value, expire=None):\n    await redis_client.set(key, value)\n    if expire:\n        await redis_client.expire(key, expire)\nasync def get_value_redis(key):\n    return await redis_client.get(key)\nasync def delete_key_redis(key):\n    await redis_client.delete(key)",
+        "detail": "backend.redis_client",
+        "documentation": {}
+    },
+    {
+        "label": "redis_client",
+        "kind": 5,
+        "importPath": "backend.redis_client",
+        "description": "backend.redis_client",
+        "peekOfCode": "redis_client = redis.Redis(host=redis_host, port=6379, db=0)\nasync def add_key_value_redis(key, value, expire=None):\n    await redis_client.set(key, value)\n    if expire:\n        await redis_client.expire(key, expire)\nasync def get_value_redis(key):\n    return await redis_client.get(key)\nasync def delete_key_redis(key):\n    await redis_client.delete(key)",
+        "detail": "backend.redis_client",
+        "documentation": {}
+    },
+    {
+        "label": "_Known",
+        "kind": 6,
+        "importPath": "frontend.node_modules.flatted.python.flatted",
+        "description": "frontend.node_modules.flatted.python.flatted",
+        "peekOfCode": "class _Known:\n    def __init__(self):\n        self.key = []\n        self.value = []\nclass _String:\n    def __init__(self, value):\n        self.value = value\ndef _array_keys(value):\n    keys = []\n    i = 0",
+        "detail": "frontend.node_modules.flatted.python.flatted",
+        "documentation": {}
+    },
+    {
+        "label": "_String",
+        "kind": 6,
+        "importPath": "frontend.node_modules.flatted.python.flatted",
+        "description": "frontend.node_modules.flatted.python.flatted",
+        "peekOfCode": "class _String:\n    def __init__(self, value):\n        self.value = value\ndef _array_keys(value):\n    keys = []\n    i = 0\n    for _ in value:\n        keys.append(i)\n        i += 1\n    return keys",
+        "detail": "frontend.node_modules.flatted.python.flatted",
+        "documentation": {}
+    },
+    {
+        "label": "parse",
+        "kind": 2,
+        "importPath": "frontend.node_modules.flatted.python.flatted",
+        "description": "frontend.node_modules.flatted.python.flatted",
+        "peekOfCode": "def parse(value, *args, **kwargs):\n    json = _json.loads(value, *args, **kwargs)\n    wrapped = []\n    for value in json:\n        wrapped.append(_wrap(value))\n    input = []\n    for value in wrapped:\n        if isinstance(value, _String):\n            input.append(value.value)\n        else:",
+        "detail": "frontend.node_modules.flatted.python.flatted",
+        "documentation": {}
+    },
+    {
+        "label": "stringify",
+        "kind": 2,
+        "importPath": "frontend.node_modules.flatted.python.flatted",
+        "description": "frontend.node_modules.flatted.python.flatted",
+        "peekOfCode": "def stringify(value, *args, **kwargs):\n    known = _Known()\n    input = []\n    output = []\n    i = int(_index(known, input, value))\n    while i < len(input):\n        output.append(_transform(known, input, input[i]))\n        i += 1\n    return _json.dumps(output, *args, **kwargs)",
+        "detail": "frontend.node_modules.flatted.python.flatted",
+        "documentation": {}
+    },
+    {
+        "label": "stringify",
+        "kind": 2,
+        "importPath": "frontend.node_modules.flatted.python.test",
+        "description": "frontend.node_modules.flatted.python.test",
+        "peekOfCode": "def stringify(value):\n    return _stringify(value, separators=(',', ':'))\nassert stringify([None, None]) == '[[null,null]]'\na = []\no = {}\nassert stringify(a) == '[[]]'\nassert stringify(o) == '[{}]'\na.append(a)\no['o'] = o\nassert stringify(a) == '[[\"0\"]]'",
+        "detail": "frontend.node_modules.flatted.python.test",
+        "documentation": {}
+    },
+    {
+        "label": "a",
+        "kind": 5,
+        "importPath": "frontend.node_modules.flatted.python.test",
+        "description": "frontend.node_modules.flatted.python.test",
+        "peekOfCode": "a = []\no = {}\nassert stringify(a) == '[[]]'\nassert stringify(o) == '[{}]'\na.append(a)\no['o'] = o\nassert stringify(a) == '[[\"0\"]]'\nassert stringify(o) == '[{\"o\":\"0\"}]'\nb = parse(stringify(a))\nassert isinstance(b, list) and b[0] == b",
+        "detail": "frontend.node_modules.flatted.python.test",
+        "documentation": {}
+    },
+    {
+        "label": "o",
+        "kind": 5,
+        "importPath": "frontend.node_modules.flatted.python.test",
+        "description": "frontend.node_modules.flatted.python.test",
+        "peekOfCode": "o = {}\nassert stringify(a) == '[[]]'\nassert stringify(o) == '[{}]'\na.append(a)\no['o'] = o\nassert stringify(a) == '[[\"0\"]]'\nassert stringify(o) == '[{\"o\":\"0\"}]'\nb = parse(stringify(a))\nassert isinstance(b, list) and b[0] == b\na.append(1)",
+        "detail": "frontend.node_modules.flatted.python.test",
+        "documentation": {}
+    },
+    {
+        "label": "o['o']",
+        "kind": 5,
+        "importPath": "frontend.node_modules.flatted.python.test",
+        "description": "frontend.node_modules.flatted.python.test",
+        "peekOfCode": "o['o'] = o\nassert stringify(a) == '[[\"0\"]]'\nassert stringify(o) == '[{\"o\":\"0\"}]'\nb = parse(stringify(a))\nassert isinstance(b, list) and b[0] == b\na.append(1)\na.append('two')\na.append(True)\no['one'] = 1\no['two'] = 'two'",
+        "detail": "frontend.node_modules.flatted.python.test",
+        "documentation": {}
+    },
+    {
+        "label": "b",
+        "kind": 5,
+        "importPath": "frontend.node_modules.flatted.python.test",
+        "description": "frontend.node_modules.flatted.python.test",
+        "peekOfCode": "b = parse(stringify(a))\nassert isinstance(b, list) and b[0] == b\na.append(1)\na.append('two')\na.append(True)\no['one'] = 1\no['two'] = 'two'\no['three'] = True\nassert stringify(a) == '[[\"0\",1,\"1\",true],\"two\"]'\nassert stringify(o) == '[{\"o\":\"0\",\"one\":1,\"two\":\"1\",\"three\":true},\"two\"]'",
+        "detail": "frontend.node_modules.flatted.python.test",
+        "documentation": {}
+    },
+    {
+        "label": "o['one']",
+        "kind": 5,
+        "importPath": "frontend.node_modules.flatted.python.test",
+        "description": "frontend.node_modules.flatted.python.test",
+        "peekOfCode": "o['one'] = 1\no['two'] = 'two'\no['three'] = True\nassert stringify(a) == '[[\"0\",1,\"1\",true],\"two\"]'\nassert stringify(o) == '[{\"o\":\"0\",\"one\":1,\"two\":\"1\",\"three\":true},\"two\"]'\na.append(o)\no['a'] = a\nassert stringify(a) == '[[\"0\",1,\"1\",true,\"2\"],\"two\",{\"o\":\"2\",\"one\":1,\"two\":\"1\",\"three\":true,\"a\":\"0\"}]'\nassert stringify(o) == '[{\"o\":\"0\",\"one\":1,\"two\":\"1\",\"three\":true,\"a\":\"2\"},\"two\",[\"2\",1,\"1\",true,\"0\"]]'\na.append({'test': 'OK'})",
+        "detail": "frontend.node_modules.flatted.python.test",
+        "documentation": {}
+    },
+    {
+        "label": "o['two']",
+        "kind": 5,
+        "importPath": "frontend.node_modules.flatted.python.test",
+        "description": "frontend.node_modules.flatted.python.test",
+        "peekOfCode": "o['two'] = 'two'\no['three'] = True\nassert stringify(a) == '[[\"0\",1,\"1\",true],\"two\"]'\nassert stringify(o) == '[{\"o\":\"0\",\"one\":1,\"two\":\"1\",\"three\":true},\"two\"]'\na.append(o)\no['a'] = a\nassert stringify(a) == '[[\"0\",1,\"1\",true,\"2\"],\"two\",{\"o\":\"2\",\"one\":1,\"two\":\"1\",\"three\":true,\"a\":\"0\"}]'\nassert stringify(o) == '[{\"o\":\"0\",\"one\":1,\"two\":\"1\",\"three\":true,\"a\":\"2\"},\"two\",[\"2\",1,\"1\",true,\"0\"]]'\na.append({'test': 'OK'})\na.append([1, 2, 3])",
+        "detail": "frontend.node_modules.flatted.python.test",
+        "documentation": {}
+    },
+    {
+        "label": "o['three']",
+        "kind": 5,
+        "importPath": "frontend.node_modules.flatted.python.test",
+        "description": "frontend.node_modules.flatted.python.test",
+        "peekOfCode": "o['three'] = True\nassert stringify(a) == '[[\"0\",1,\"1\",true],\"two\"]'\nassert stringify(o) == '[{\"o\":\"0\",\"one\":1,\"two\":\"1\",\"three\":true},\"two\"]'\na.append(o)\no['a'] = a\nassert stringify(a) == '[[\"0\",1,\"1\",true,\"2\"],\"two\",{\"o\":\"2\",\"one\":1,\"two\":\"1\",\"three\":true,\"a\":\"0\"}]'\nassert stringify(o) == '[{\"o\":\"0\",\"one\":1,\"two\":\"1\",\"three\":true,\"a\":\"2\"},\"two\",[\"2\",1,\"1\",true,\"0\"]]'\na.append({'test': 'OK'})\na.append([1, 2, 3])\no['test'] = {'test': 'OK'}",
+        "detail": "frontend.node_modules.flatted.python.test",
+        "documentation": {}
+    },
+    {
+        "label": "o['a']",
+        "kind": 5,
+        "importPath": "frontend.node_modules.flatted.python.test",
+        "description": "frontend.node_modules.flatted.python.test",
+        "peekOfCode": "o['a'] = a\nassert stringify(a) == '[[\"0\",1,\"1\",true,\"2\"],\"two\",{\"o\":\"2\",\"one\":1,\"two\":\"1\",\"three\":true,\"a\":\"0\"}]'\nassert stringify(o) == '[{\"o\":\"0\",\"one\":1,\"two\":\"1\",\"three\":true,\"a\":\"2\"},\"two\",[\"2\",1,\"1\",true,\"0\"]]'\na.append({'test': 'OK'})\na.append([1, 2, 3])\no['test'] = {'test': 'OK'}\no['array'] = [1, 2, 3]\nassert stringify(a) == '[[\"0\",1,\"1\",true,\"2\",\"3\",\"4\"],\"two\",{\"o\":\"2\",\"one\":1,\"two\":\"1\",\"three\":true,\"a\":\"0\",\"test\":\"3\",\"array\":\"4\"},{\"test\":\"5\"},[1,2,3],\"OK\"]'\nassert stringify(o) == '[{\"o\":\"0\",\"one\":1,\"two\":\"1\",\"three\":true,\"a\":\"2\",\"test\":\"3\",\"array\":\"4\"},\"two\",[\"2\",1,\"1\",true,\"0\",\"3\",\"4\"],{\"test\":\"5\"},[1,2,3],\"OK\"]'\na2 = parse(stringify(a));",
+        "detail": "frontend.node_modules.flatted.python.test",
+        "documentation": {}
+    },
+    {
+        "label": "o['test']",
+        "kind": 5,
+        "importPath": "frontend.node_modules.flatted.python.test",
+        "description": "frontend.node_modules.flatted.python.test",
+        "peekOfCode": "o['test'] = {'test': 'OK'}\no['array'] = [1, 2, 3]\nassert stringify(a) == '[[\"0\",1,\"1\",true,\"2\",\"3\",\"4\"],\"two\",{\"o\":\"2\",\"one\":1,\"two\":\"1\",\"three\":true,\"a\":\"0\",\"test\":\"3\",\"array\":\"4\"},{\"test\":\"5\"},[1,2,3],\"OK\"]'\nassert stringify(o) == '[{\"o\":\"0\",\"one\":1,\"two\":\"1\",\"three\":true,\"a\":\"2\",\"test\":\"3\",\"array\":\"4\"},\"two\",[\"2\",1,\"1\",true,\"0\",\"3\",\"4\"],{\"test\":\"5\"},[1,2,3],\"OK\"]'\na2 = parse(stringify(a));\no2 = parse(stringify(o));\nassert a2[0] == a2\nassert o2['o'] == o2\nassert a2[1] == 1 and a2[2] == 'two' and a2[3] == True and isinstance(a2[4], dict)\nassert a2[4] == a2[4]['o'] and a2 == a2[4]['o']['a']",
+        "detail": "frontend.node_modules.flatted.python.test",
+        "documentation": {}
+    },
+    {
+        "label": "o['array']",
+        "kind": 5,
+        "importPath": "frontend.node_modules.flatted.python.test",
+        "description": "frontend.node_modules.flatted.python.test",
+        "peekOfCode": "o['array'] = [1, 2, 3]\nassert stringify(a) == '[[\"0\",1,\"1\",true,\"2\",\"3\",\"4\"],\"two\",{\"o\":\"2\",\"one\":1,\"two\":\"1\",\"three\":true,\"a\":\"0\",\"test\":\"3\",\"array\":\"4\"},{\"test\":\"5\"},[1,2,3],\"OK\"]'\nassert stringify(o) == '[{\"o\":\"0\",\"one\":1,\"two\":\"1\",\"three\":true,\"a\":\"2\",\"test\":\"3\",\"array\":\"4\"},\"two\",[\"2\",1,\"1\",true,\"0\",\"3\",\"4\"],{\"test\":\"5\"},[1,2,3],\"OK\"]'\na2 = parse(stringify(a));\no2 = parse(stringify(o));\nassert a2[0] == a2\nassert o2['o'] == o2\nassert a2[1] == 1 and a2[2] == 'two' and a2[3] == True and isinstance(a2[4], dict)\nassert a2[4] == a2[4]['o'] and a2 == a2[4]['o']['a']\nstr = parse('[{\"prop\":\"1\",\"a\":\"2\",\"b\":\"3\"},{\"value\":123},[\"4\",\"5\"],{\"e\":\"6\",\"t\":\"7\",\"p\":4},{},{\"b\":\"8\"},\"f\",{\"a\":\"9\"},[\"10\"],\"sup\",{\"a\":1,\"d\":2,\"c\":\"7\",\"z\":\"11\",\"h\":1},{\"g\":2,\"a\":\"7\",\"b\":\"12\",\"f\":6},{\"r\":4,\"u\":\"7\",\"c\":5}]')",
+        "detail": "frontend.node_modules.flatted.python.test",
+        "documentation": {}
+    },
+    {
+        "label": "a2",
+        "kind": 5,
+        "importPath": "frontend.node_modules.flatted.python.test",
+        "description": "frontend.node_modules.flatted.python.test",
+        "peekOfCode": "a2 = parse(stringify(a));\no2 = parse(stringify(o));\nassert a2[0] == a2\nassert o2['o'] == o2\nassert a2[1] == 1 and a2[2] == 'two' and a2[3] == True and isinstance(a2[4], dict)\nassert a2[4] == a2[4]['o'] and a2 == a2[4]['o']['a']\nstr = parse('[{\"prop\":\"1\",\"a\":\"2\",\"b\":\"3\"},{\"value\":123},[\"4\",\"5\"],{\"e\":\"6\",\"t\":\"7\",\"p\":4},{},{\"b\":\"8\"},\"f\",{\"a\":\"9\"},[\"10\"],\"sup\",{\"a\":1,\"d\":2,\"c\":\"7\",\"z\":\"11\",\"h\":1},{\"g\":2,\"a\":\"7\",\"b\":\"12\",\"f\":6},{\"r\":4,\"u\":\"7\",\"c\":5}]')\nassert str['b']['t']['a'] == 'sup' and str['a'][1]['b'][0]['c'] == str['b']['t']\noo = parse('[{\"a\":\"1\",\"b\":\"0\",\"c\":\"2\"},{\"aa\":\"3\"},{\"ca\":\"4\",\"cb\":\"5\",\"cc\":\"6\",\"cd\":\"7\",\"ce\":\"8\",\"cf\":\"9\"},{\"aaa\":\"10\"},{\"caa\":\"4\"},{\"cba\":\"5\"},{\"cca\":\"2\"},{\"cda\":\"4\"},\"value2\",\"value3\",\"value1\"]');\nassert oo['a']['aa']['aaa'] == 'value1' and oo == oo['b'] and oo['c']['ca']['caa'] == oo['c']['ca']",
+        "detail": "frontend.node_modules.flatted.python.test",
+        "documentation": {}
+    },
+    {
+        "label": "o2",
+        "kind": 5,
+        "importPath": "frontend.node_modules.flatted.python.test",
+        "description": "frontend.node_modules.flatted.python.test",
+        "peekOfCode": "o2 = parse(stringify(o));\nassert a2[0] == a2\nassert o2['o'] == o2\nassert a2[1] == 1 and a2[2] == 'two' and a2[3] == True and isinstance(a2[4], dict)\nassert a2[4] == a2[4]['o'] and a2 == a2[4]['o']['a']\nstr = parse('[{\"prop\":\"1\",\"a\":\"2\",\"b\":\"3\"},{\"value\":123},[\"4\",\"5\"],{\"e\":\"6\",\"t\":\"7\",\"p\":4},{},{\"b\":\"8\"},\"f\",{\"a\":\"9\"},[\"10\"],\"sup\",{\"a\":1,\"d\":2,\"c\":\"7\",\"z\":\"11\",\"h\":1},{\"g\":2,\"a\":\"7\",\"b\":\"12\",\"f\":6},{\"r\":4,\"u\":\"7\",\"c\":5}]')\nassert str['b']['t']['a'] == 'sup' and str['a'][1]['b'][0]['c'] == str['b']['t']\noo = parse('[{\"a\":\"1\",\"b\":\"0\",\"c\":\"2\"},{\"aa\":\"3\"},{\"ca\":\"4\",\"cb\":\"5\",\"cc\":\"6\",\"cd\":\"7\",\"ce\":\"8\",\"cf\":\"9\"},{\"aaa\":\"10\"},{\"caa\":\"4\"},{\"cba\":\"5\"},{\"cca\":\"2\"},{\"cda\":\"4\"},\"value2\",\"value3\",\"value1\"]');\nassert oo['a']['aa']['aaa'] == 'value1' and oo == oo['b'] and oo['c']['ca']['caa'] == oo['c']['ca']\nprint('OK')",
+        "detail": "frontend.node_modules.flatted.python.test",
+        "documentation": {}
+    },
+    {
+        "label": "str",
+        "kind": 5,
+        "importPath": "frontend.node_modules.flatted.python.test",
+        "description": "frontend.node_modules.flatted.python.test",
+        "peekOfCode": "str = parse('[{\"prop\":\"1\",\"a\":\"2\",\"b\":\"3\"},{\"value\":123},[\"4\",\"5\"],{\"e\":\"6\",\"t\":\"7\",\"p\":4},{},{\"b\":\"8\"},\"f\",{\"a\":\"9\"},[\"10\"],\"sup\",{\"a\":1,\"d\":2,\"c\":\"7\",\"z\":\"11\",\"h\":1},{\"g\":2,\"a\":\"7\",\"b\":\"12\",\"f\":6},{\"r\":4,\"u\":\"7\",\"c\":5}]')\nassert str['b']['t']['a'] == 'sup' and str['a'][1]['b'][0]['c'] == str['b']['t']\noo = parse('[{\"a\":\"1\",\"b\":\"0\",\"c\":\"2\"},{\"aa\":\"3\"},{\"ca\":\"4\",\"cb\":\"5\",\"cc\":\"6\",\"cd\":\"7\",\"ce\":\"8\",\"cf\":\"9\"},{\"aaa\":\"10\"},{\"caa\":\"4\"},{\"cba\":\"5\"},{\"cca\":\"2\"},{\"cda\":\"4\"},\"value2\",\"value3\",\"value1\"]');\nassert oo['a']['aa']['aaa'] == 'value1' and oo == oo['b'] and oo['c']['ca']['caa'] == oo['c']['ca']\nprint('OK')",
+        "detail": "frontend.node_modules.flatted.python.test",
+        "documentation": {}
+    },
+    {
+        "label": "oo",
+        "kind": 5,
+        "importPath": "frontend.node_modules.flatted.python.test",
+        "description": "frontend.node_modules.flatted.python.test",
+        "peekOfCode": "oo = parse('[{\"a\":\"1\",\"b\":\"0\",\"c\":\"2\"},{\"aa\":\"3\"},{\"ca\":\"4\",\"cb\":\"5\",\"cc\":\"6\",\"cd\":\"7\",\"ce\":\"8\",\"cf\":\"9\"},{\"aaa\":\"10\"},{\"caa\":\"4\"},{\"cba\":\"5\"},{\"cca\":\"2\"},{\"cda\":\"4\"},\"value2\",\"value3\",\"value1\"]');\nassert oo['a']['aa']['aaa'] == 'value1' and oo == oo['b'] and oo['c']['ca']['caa'] == oo['c']['ca']\nprint('OK')",
+        "detail": "frontend.node_modules.flatted.python.test",
+        "documentation": {}
+    }
+]
